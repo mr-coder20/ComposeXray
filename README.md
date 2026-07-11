@@ -93,18 +93,6 @@ Experience a UI that lives and breathes.
 
 ---
 
-## 📸 Intelligence Gallery / گالری تصاویر
-
-<div align="center">
-    <p><i>Command Center Dashboard - مرکز فرماندهی و داشبورد</i></p>
-    <img src="https://mr-coder20.github.io/ComposeXray/preview_dashboard.png" width="900">
-    <br>
-    <p><i>Neural Scanning Pulse - پالس اسکن عصبی</i></p>
-    <img src="https://mr-coder20.github.io/ComposeXray/preview_scan.png" width="900">
-</div>
-
----
-
 ## 🛠️ Installation / نصب و اجرا
 
 ```bash
