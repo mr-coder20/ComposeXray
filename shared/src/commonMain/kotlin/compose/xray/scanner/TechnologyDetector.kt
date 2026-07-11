@@ -155,8 +155,17 @@ class TechnologyDetector {
         Signature("Mithril", "Frontend Framework", listOf(Regex("mithril|Mithril", RegexOption.IGNORE_CASE))),
         Signature("Marko", "Frontend Framework", listOf(Regex("marko\\.js|Marko", RegexOption.IGNORE_CASE))),
         Signature("Qwik", "Frontend Framework", listOf(Regex("qwik|Qwik", RegexOption.IGNORE_CASE))),
-        Signature("Astro", "Frontend Framework", listOf(Regex("astro|Astro", RegexOption.IGNORE_CASE))),
-        Signature("Remix", "Frontend Framework", listOf(Regex("remix|Remix", RegexOption.IGNORE_CASE))),
+        Signature("SvelteKit", "Frontend Framework", listOf(Regex("sveltekit|__sveltekit", RegexOption.IGNORE_CASE))),
+        Signature("Remix", "Frontend Framework", listOf(Regex("remix-run|remix\\.run", RegexOption.IGNORE_CASE))),
+        Signature("Qwik", "Frontend Framework", listOf(Regex("qwik|qc-id|q:base", RegexOption.IGNORE_CASE))),
+        Signature("Astro", "Frontend Framework", listOf(Regex("astro-root|astro-island", RegexOption.IGNORE_CASE))),
+        Signature("SolidStart", "Frontend Framework", listOf(Regex("solid-start|solidstart", RegexOption.IGNORE_CASE))),
+        Signature("Cloudflare Pages", "Cloud", listOf(Regex("pages\\.dev|cfpages", RegexOption.IGNORE_CASE))),
+        Signature("Vercel", "Cloud", listOf(Regex("vercel\\.app|vercel-id", RegexOption.IGNORE_CASE))),
+        Signature("Netlify", "Cloud", listOf(Regex("netlify\\.app|nf-request-id", RegexOption.IGNORE_CASE))),
+        Signature("Supabase", "BaaS", listOf(Regex("supabase-js|supabase\\.co", RegexOption.IGNORE_CASE))),
+        Signature("PocketBase", "BaaS", listOf(Regex("pocketbase", RegexOption.IGNORE_CASE))),
+        Signature("Appwrite", "BaaS", listOf(Regex("appwrite", RegexOption.IGNORE_CASE))),
 
         // =============================================
         // JAVASCRIPT LIBRARIES

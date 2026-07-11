@@ -4,4 +4,29 @@ html, body {
     margin: 0;
     padding: 0;
     overflow: hidden;
+    background-color: #020205;
+}
+
+/* Custom Cyberpunk Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #00FBFF, #FF00E5);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #00FBFF;
+}
+
+/* Selection color */
+::selection {
+    background: rgba(0, 251, 255, 0.3);
+    color: white;
 }

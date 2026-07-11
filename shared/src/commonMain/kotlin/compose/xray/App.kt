@@ -38,10 +38,20 @@ import kotlin.random.Random
 import kotlin.time.Duration.Companion.milliseconds
 
 @Composable
-fun App(viewModel: AppViewModel = remember { AppViewModel() }) {
+fun App(
+    viewModel: AppViewModel = remember { AppViewModel() },
+    initialUrl: String? = null
+) {
     val uiState by viewModel.uiState.collectAsState()
     val isAboutVisible by viewModel.isAboutVisible.collectAsState()
-    var urlInput by remember { mutableStateOf("") }
+    var urlInput by remember { mutableStateOf(initialUrl ?: "") }
+    
+    // Auto-start scan if initialUrl is provided
+    LaunchedEffect(initialUrl) {
+        if (!initialUrl.isNullOrBlank()) {
+            viewModel.analyze(initialUrl)
+        }
+    }
     
     val neonCyan = Color(0xFF00FBFF)
     val neonMagenta = Color(0xFFFF00E5)
